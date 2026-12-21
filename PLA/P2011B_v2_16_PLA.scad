@@ -1,7 +1,7 @@
 // Экспериментальная модель. При ударе может вырвать крепления бампера на шасси. Используйте на свой страх и риск.
 // Experimental model. An impact can tear the bumper mounts out of the chassis. Use at your own risk.
 // Personal use only. No sales.
-// MJX 20208  |  P2011B v2.15 PLA  |  мм
+// MJX 20208  |  P2011B v2.16 PLA  |  мм
 // 0 — бампер, 1 — проба фары, 2 — проба крепления
 part=0;
 width=64.85;
@@ -15,7 +15,9 @@ plugW=9.10; // проход справа при взгляде спереди
 plugH=4.8;
 tabGap=0.20; // дополнительный боковой зазор только для усиков
 tabHalf=2.65; // половина высоты окна под усик
-bevel=0.45; // заходная фаска
+endGap=0.10; // торцевой зазор рассеивателя на лицевой стороне
+faceDepth=0.60; // глубина прямого участка входа
+F=lens/2+endGap;
 lip=2.40; // глубина кромки для зацепов
 ledHole=1.7; // отверстие под центральный винт
 pitch=12.0; // 16,47 минус 4,49 с округлением
@@ -49,14 +51,15 @@ loft([[-20.8,20.8,0,4.6,Z-5.3,Z+5.3],[-21.4,21.4,0,4.6,Z-4.7,Z+4.7]]);
 b([-14.7,17.75,4.3,7.3,Z-3.85,Z+3.85]);
 tube(0,6.85,9.3,Z,4);
 }
-b([-L,L,-2,lip,Z-H,Z+H]);
+// Узкий лицевой вход с расширением только внутрь
+b([-F,F,-2,lip,Z-H,Z+H]);
+loft([[-F,F,faceDepth,faceDepth+0.01,Z-H,Z+H],[-L,L,faceDepth+L-F,lip,Z-H,Z+H]]);
 b([-P,P,-2,seat,Z-Q,Z+Q]);
 tube(0,seat-0.1,seat+5,Z,ledHole);
 pair(){
 // Два окна для защёлок рассеивателя
-// Плавный вход, узкая часть под стержень и карман за кромкой
-loft([[L-0.5,L+tabGap+bevel,-1,0,Z-tabHalf,Z+tabHalf],[L-0.5,L+tabGap,bevel-0.01,bevel,Z-tabHalf,Z+tabHalf]]);
-b([L-0.5,L+tabGap,-1,lip+0.05,Z-tabHalf,Z+tabHalf]);
+// За лицевым бортиком — расширение к пазу усика под 45 градусов
+loft([[L-0.5,F,faceDepth,faceDepth+0.01,Z-tabHalf,Z+tabHalf],[L-0.5,L+tabGap,faceDepth+L+tabGap-F,lip+0.05,Z-tabHalf,Z+tabHalf]]);
 b([P-0.26,L+1.25+tabGap,lip,4.95,Z-tabHalf,Z+tabHalf]);
 }
 // Разъём и провод выходят через одно прямоугольное окно
@@ -114,7 +117,7 @@ tube(outer/2,R-pinDepth,R+1,3.6,pin);
 }
 }
 if(part==0){head();guard();shield();}
-if(part==1)rotate([90,0,0])translate([0,0,-Z])intersection(){head();b([-18,18,0,seat+5,Z-5.3,Z+5.3]);}
+if(part==1)intersection(){head();b([-18.025,18.025,0,seat+5,Z-5.3,Z+5.3]);}
 if(part==2)rotate([-90,0,0])translate([0,-R,0])intersection(){shield();b([-20,20,R-11.5,R,0,15]);}
 
 
