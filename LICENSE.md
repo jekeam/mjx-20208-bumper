@@ -6,7 +6,7 @@ You may download the project files, modify them privately and print parts for yo
 
 **No sales.** You may not sell the digital files, modified versions or physical prints. Paid printing, resale, inclusion in commercial kits and other commercial use are prohibited. No permission is granted to redistribute or sublicense the files, except as required by the hosting platform's terms. Other rights are reserved.
 
-The model is provided as is. Check fit and operation before use.
+Experimental model. An impact can tear the bumper mounts out of the chassis. Use at your own risk. The model is provided as is. Check fit and operation before use.
 
 ---
 
@@ -14,4 +14,4 @@ The model is provided as is. Check fit and operation before use.
 
 **Продажа запрещена.** Запрет распространяется на цифровые файлы, изменённые версии и напечатанные детали. Запрещены платная печать на заказ, перепродажа, включение в коммерческие наборы и другое коммерческое использование. Разрешение на распространение файлов и выдачу сублицензий не предоставляется, за исключением случаев, предусмотренных условиями площадки. Остальные права сохранены.
 
-Модель предоставляется как есть. Перед использованием проверьте посадку и работу детали.
+Экспериментальная модель. При ударе может вырвать крепления бампера на шасси. Используйте на свой страх и риск. Модель предоставляется как есть. Перед использованием проверьте посадку и работу детали.

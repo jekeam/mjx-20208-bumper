@@ -1,3 +1,6 @@
+> [!WARNING]
+> **EXPERIMENTAL MODEL.** An impact can tear the bumper mounts out of the chassis. Use at your own risk.
+
 ![MJX 20208 front bumper · PLA](media/hero.png)
 
 # MJX 20208 · Front bumper with LED mount

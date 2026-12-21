@@ -1,3 +1,6 @@
+// Экспериментальная модель. При ударе может вырвать крепления бампера на шасси. Используйте на свой страх и риск.
+// Experimental model. An impact can tear the bumper mounts out of the chassis. Use at your own risk.
+// Personal use only. No sales.
 // MJX 20208  |  P2011B v2.15 PLA  |  мм
 // 0 — бампер, 1 — проба фары, 2 — проба крепления
 part=0;
