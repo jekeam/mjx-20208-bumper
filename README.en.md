@@ -2,7 +2,7 @@
 
 # MJX 20208 · Front bumper with LED mount
 
-[Русский](README.md) · [Download v2.15](https://github.com/jekeam/mjx-20208-bumper/releases/tag/v2.15) · [Rotate the STL](PLA/P2011B_v2_15_PLA.stl) · [License](LICENSE.md)
+[Русский](README.md) · **[Launch 3D viewer](https://jekeam.github.io/mjx-20208-bumper/)** · [Download v2.15](https://github.com/jekeam/mjx-20208-bumper/releases/tag/v2.15) · [Rotate the STL](PLA/P2011B_v2_15_PLA.stl) · [License](LICENSE.md)
 
 This replacement for the P2011B bumper was modelled from measurements of a broken part. Reuse the original LED board, diffuser and hardware.
 

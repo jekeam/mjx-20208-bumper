@@ -2,7 +2,7 @@
 
 # MJX 20208 · Передний бампер с LED
 
-[English](README.en.md) · [Скачать PLA v2.15](https://github.com/jekeam/mjx-20208-bumper/releases/tag/v2.15) · [Покрутить STL на GitHub](PLA/P2011B_v2_15_PLA.stl) · [Условия использования](LICENSE.md)
+[English](README.en.md) · **[Открыть 3D-демо](https://jekeam.github.io/mjx-20208-bumper/)** · [Скачать PLA v2.15](https://github.com/jekeam/mjx-20208-bumper/releases/tag/v2.15) · [Покрутить STL на GitHub](PLA/P2011B_v2_15_PLA.stl) · [Условия использования](LICENSE.md)
 
 Замена сломанного бампера P2011B для радиоуправляемой MJX 20208. Геометрия восстановлена по замерам. Со штатного бампера можно переставить светодиодную плату, белый рассеиватель и крепёж.
 
